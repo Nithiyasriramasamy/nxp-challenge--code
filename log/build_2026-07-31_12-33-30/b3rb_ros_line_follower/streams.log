@@ -1,0 +1,34 @@
+[0.523s] Invoking command in '/home/nithya/Downloads/new ros setup/NXP_CUP_INDIA_2026/src/b3rb_ros_line_follower/b3rb_ros_line_follower': PYTHONPATH=/home/nithya/Downloads/new ros setup/NXP_CUP_INDIA_2026/build/b3rb_ros_line_follower/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/nithya/Downloads/new ros setup/NXP_CUP_INDIA_2026/install/b3rb_ros_line_follower/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/b3rb_ros_line_follower build --build-base /home/nithya/Downloads/new ros setup/NXP_CUP_INDIA_2026/build/b3rb_ros_line_follower/build install --record /home/nithya/Downloads/new ros setup/NXP_CUP_INDIA_2026/build/b3rb_ros_line_follower/install.log --install-scripts $base/lib/b3rb_ros_line_follower --single-version-externally-managed install_data
+[0.716s] running egg_info
+[0.716s] writing ../../../build/b3rb_ros_line_follower/b3rb_ros_line_follower.egg-info/PKG-INFO
+[0.716s] writing dependency_links to ../../../build/b3rb_ros_line_follower/b3rb_ros_line_follower.egg-info/dependency_links.txt
+[0.716s] writing entry points to ../../../build/b3rb_ros_line_follower/b3rb_ros_line_follower.egg-info/entry_points.txt
+[0.716s] writing requirements to ../../../build/b3rb_ros_line_follower/b3rb_ros_line_follower.egg-info/requires.txt
+[0.716s] writing top-level names to ../../../build/b3rb_ros_line_follower/b3rb_ros_line_follower.egg-info/top_level.txt
+[0.718s] reading manifest file '../../../build/b3rb_ros_line_follower/b3rb_ros_line_follower.egg-info/SOURCES.txt'
+[0.718s] adding license file 'LICENSE'
+[0.718s] writing manifest file '../../../build/b3rb_ros_line_follower/b3rb_ros_line_follower.egg-info/SOURCES.txt'
+[0.718s] running build
+[0.718s] running build_py
+[0.718s] copying b3rb_ros_line_follower/b3rb_ros_line_follower.py -> /home/nithya/Downloads/new ros setup/NXP_CUP_INDIA_2026/build/b3rb_ros_line_follower/build/lib/b3rb_ros_line_follower
+[0.718s] copying b3rb_ros_line_follower/b3rb_ros_edge_vectors.py -> /home/nithya/Downloads/new ros setup/NXP_CUP_INDIA_2026/build/b3rb_ros_line_follower/build/lib/b3rb_ros_line_follower
+[0.718s] copying b3rb_ros_line_follower/b3rb_ros_qr_detector.py -> /home/nithya/Downloads/new ros setup/NXP_CUP_INDIA_2026/build/b3rb_ros_line_follower/build/lib/b3rb_ros_line_follower
+[0.718s] running install
+[0.719s] running install_lib
+[0.720s] copying /home/nithya/Downloads/new ros setup/NXP_CUP_INDIA_2026/build/b3rb_ros_line_follower/build/lib/b3rb_ros_line_follower/b3rb_ros_line_follower.py -> /home/nithya/Downloads/new ros setup/NXP_CUP_INDIA_2026/install/b3rb_ros_line_follower/lib/python3.10/site-packages/b3rb_ros_line_follower
+[0.720s] copying /home/nithya/Downloads/new ros setup/NXP_CUP_INDIA_2026/build/b3rb_ros_line_follower/build/lib/b3rb_ros_line_follower/b3rb_ros_edge_vectors.py -> /home/nithya/Downloads/new ros setup/NXP_CUP_INDIA_2026/install/b3rb_ros_line_follower/lib/python3.10/site-packages/b3rb_ros_line_follower
+[0.720s] copying /home/nithya/Downloads/new ros setup/NXP_CUP_INDIA_2026/build/b3rb_ros_line_follower/build/lib/b3rb_ros_line_follower/b3rb_ros_qr_detector.py -> /home/nithya/Downloads/new ros setup/NXP_CUP_INDIA_2026/install/b3rb_ros_line_follower/lib/python3.10/site-packages/b3rb_ros_line_follower
+[0.721s] byte-compiling /home/nithya/Downloads/new ros setup/NXP_CUP_INDIA_2026/install/b3rb_ros_line_follower/lib/python3.10/site-packages/b3rb_ros_line_follower/b3rb_ros_line_follower.py to b3rb_ros_line_follower.cpython-310.pyc
+[0.723s] byte-compiling /home/nithya/Downloads/new ros setup/NXP_CUP_INDIA_2026/install/b3rb_ros_line_follower/lib/python3.10/site-packages/b3rb_ros_line_follower/b3rb_ros_edge_vectors.py to b3rb_ros_edge_vectors.cpython-310.pyc
+[0.724s] byte-compiling /home/nithya/Downloads/new ros setup/NXP_CUP_INDIA_2026/install/b3rb_ros_line_follower/lib/python3.10/site-packages/b3rb_ros_line_follower/b3rb_ros_qr_detector.py to b3rb_ros_qr_detector.cpython-310.pyc
+[0.725s] running install_data
+[0.725s] running install_egg_info
+[0.726s] removing '/home/nithya/Downloads/new ros setup/NXP_CUP_INDIA_2026/install/b3rb_ros_line_follower/lib/python3.10/site-packages/b3rb_ros_line_follower-0.0.0-py3.10.egg-info' (and everything under it)
+[0.727s] Copying ../../../build/b3rb_ros_line_follower/b3rb_ros_line_follower.egg-info to /home/nithya/Downloads/new ros setup/NXP_CUP_INDIA_2026/install/b3rb_ros_line_follower/lib/python3.10/site-packages/b3rb_ros_line_follower-0.0.0-py3.10.egg-info
+[0.727s] running install_scripts
+[0.743s] Installing detect script to /home/nithya/Downloads/new ros setup/NXP_CUP_INDIA_2026/install/b3rb_ros_line_follower/lib/b3rb_ros_line_follower
+[0.743s] Installing qr_detect script to /home/nithya/Downloads/new ros setup/NXP_CUP_INDIA_2026/install/b3rb_ros_line_follower/lib/b3rb_ros_line_follower
+[0.743s] Installing runner script to /home/nithya/Downloads/new ros setup/NXP_CUP_INDIA_2026/install/b3rb_ros_line_follower/lib/b3rb_ros_line_follower
+[0.743s] Installing vectors script to /home/nithya/Downloads/new ros setup/NXP_CUP_INDIA_2026/install/b3rb_ros_line_follower/lib/b3rb_ros_line_follower
+[0.743s] writing list of installed files to '/home/nithya/Downloads/new ros setup/NXP_CUP_INDIA_2026/build/b3rb_ros_line_follower/install.log'
+[0.761s] Invoked command in '/home/nithya/Downloads/new ros setup/NXP_CUP_INDIA_2026/src/b3rb_ros_line_follower/b3rb_ros_line_follower' returned '0': PYTHONPATH=/home/nithya/Downloads/new ros setup/NXP_CUP_INDIA_2026/build/b3rb_ros_line_follower/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/nithya/Downloads/new ros setup/NXP_CUP_INDIA_2026/install/b3rb_ros_line_follower/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/b3rb_ros_line_follower build --build-base /home/nithya/Downloads/new ros setup/NXP_CUP_INDIA_2026/build/b3rb_ros_line_follower/build install --record /home/nithya/Downloads/new ros setup/NXP_CUP_INDIA_2026/build/b3rb_ros_line_follower/install.log --install-scripts $base/lib/b3rb_ros_line_follower --single-version-externally-managed install_data
